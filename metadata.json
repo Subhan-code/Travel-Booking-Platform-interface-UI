@@ -1,0 +1,5 @@
+{
+  "name": "NeonRail",
+  "description": "A futuristic, dark-mode train booking application with neon green accents. Features trip search, interactive seat selection, digital boarding passes, and an AI travel assistant powered by Gemini.",
+  "requestFramePermissions": []
+}
